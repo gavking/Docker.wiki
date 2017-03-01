@@ -14,7 +14,8 @@ Run the Docker Quickstart Terminal
 
 ##Docker Images
 
-A list of docker images can be found on [DockerHub](https://hub.docker.com/)
+A list of docker images can be found on [DockerHub](https://hub.docker.com/)  
+`docker images`  //lists all images currently downloaded
 
 ##Creating Containers
 
@@ -27,5 +28,13 @@ A list of docker images can be found on [DockerHub](https://hub.docker.com/)
 
 ## Starting and Stopping Containers  
 
-``
-``
+`docker start container_name` //starts the selected container  
+`docker stop container_name`  //stops the selected container
+
+## Opening a bash terminal in Container
+
+`docker exec -it container_name /bin/bash`  //opens an interactive terminal
+
+## Managing the Docker Machine Host
+
+`docker-machine ls`  //lists details about the host running the Docker Engine, including IP address
