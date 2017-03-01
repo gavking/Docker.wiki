@@ -1,4 +1,4 @@
-##Basics
+##How Docker Works
 
 For a good explanation of how Docker works go here:
 
