@@ -9,7 +9,7 @@ This creates a Linux VirtualBox VM called "default" which will run the Docker En
 
 Run the Docker Quickstart Terminal
 
-`docker`  //shows a list of Docker commands
+`docker`  //shows a list of Docker commands  
 `docker run hello-world`  //useful for testing the docker installation
 
 ##Docker Images
