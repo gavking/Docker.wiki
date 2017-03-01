@@ -16,9 +16,16 @@ Run the Docker Quickstart Terminal
 
 A list of docker images can be found on [DockerHub](https://hub.docker.com/)
 
-##Creating containers
+##Creating Containers
 
-`docker run docker-image` //create a container from selected image 
-``
+`docker run docker-image` //creates and starts a container from selected image  
+
+## Listing Containers  
+
+`docker ps -a`  //list all running containers
+`docker container-list -a`  //lists all containers including those not running
+
+## Starting and Stopping Containers  
+
 ``
 ``
