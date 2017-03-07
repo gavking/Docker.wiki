@@ -2,4 +2,4 @@
 
 `docker ps -a -q --filter=ancestor=docker-image| xargs -I {} docker rm {}`
 
-... where docker-image is set to the relevant image.
+... where docker-image is set to the name of the relevant image.
