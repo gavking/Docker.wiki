@@ -7,6 +7,20 @@ A quick example that I tested and found works is here:
 
 If using Docker-Toolbox on Windows be sure to put all the files in a new folder in 'C:/users/username/' so that they can be shared between the Windows Host and the VirtualBox VM. This share is setup when ToolBox was installed.
 
+##Example docker-compose.yml file##
+
+    version: '2'
+    services:
+      web:
+        build: .
+        ports:
+            - "5000:5000"
+        volumes:
+            - .:/code
+    redis:
+        image: "redis:alpine"
+
+
 ##Commands##
 
 `docker-compose` - lists all the commands that docker-compose accepts
@@ -16,5 +30,5 @@ If using Docker-Toolbox on Windows be sure to put all the files in a new folder 
 `docker-compose run [service]` - used to run commands inside the containers listed as service in docker-compose.yml
 
 **Examples:**
-
+`docker-compose run web pwd` - lists the pwd for containers listed as web in docker-compose.yml
 `docker-compose run web env` - lists the environment where 'web' is a service specified in the docker-compose.yml file.
