@@ -5,7 +5,7 @@ Docker Compose can be used to specify and quickly deploy multiple Docker contain
 A quick example that I tested and found works is here:
 [Docker Compose Getting Started](https://docs.docker.com/compose/gettingstarted/)
 
-If using Docker-Toolbox on Windows be sure to put all the files in a new folder in 'C:/users/username/' so that they can be shared between the Windows Host and the VirtualBox VM. This share is setup when ToolBox was installed.
+If using Docker-Toolbox on Windows be sure to put all the files in a new folder in 'C:/users/[username]/' so that they can be shared between the Windows Host and the VirtualBox VM. This share is setup when ToolBox was installed.
 
 ##Example docker-compose.yml file##
 
@@ -20,7 +20,7 @@ If using Docker-Toolbox on Windows be sure to put all the files in a new folder 
     redis:
         image: "redis:alpine"
 
-This Compose file uses version '2' of docker-compose and defines two "services" named 'web' and 'redis'. The 'web' service is to be built from a Dockerfile in the current directory, "." (Dockerfile's are recipes for creating containers). It will forward the exposed port 5000 on the container to port 5000 on the host machine. Mounts the project directory on the host to /code inside the container, allowing you to modify the code without having to rebuild the image. The 'redis' service uses a public Redis image pulled from the Docker Hub registry. The overall outcome of running this file would be two containers that are linked and a web app running on VM-HOST-IP:5000.
+This Compose file uses version '2' of docker-compose and defines two "services" named 'web' and 'redis'. The 'web' service container is to be built from a Dockerfile in the same directory (Dockerfile's are recipes for creating containers). It will forward the exposed port 5000 on the container to port 5000 on the host machine. Mounts the project directory on the host to /code inside the container, allowing you to modify the code without having to rebuild the image. The 'redis' service uses a public Redis image pulled from the Docker Hub registry. The overall outcome of running docker-compose with this file would be two containers one running "Redis" and another running the web app accessible at VM-HOST-IP:5000.
 
 ##Commands##
 
