@@ -24,12 +24,18 @@ This Compose file uses version '2' of docker-compose and defines two "services" 
 
 ##Commands##
 
-`docker-compose` - lists all the commands that docker-compose accepts
+`docker-compose --help` - lists all the commands that docker-compose accepts
 
-`docker-compose up -d` - Reads the compose file and creates the containers. The '-d' flag runs it as a daemon so the CLI is still available after it runs.
+`docker-compose up -d` - Reads the compose file and creates the containers. The '-d' flag runs it as a daemon so the CLI is still available after it runs.  
+
+`docker-compose stop` - Stops all the containers.
+
+`docker-compose start` - Starts all the containers.
+
+`docker-compose down` - Removes the containers, add the option '--volumes' to remove any data volumes.
 
 `docker-compose run [service]` - used to run commands inside the containers listed as service in docker-compose.yml
 
 **Examples:**
 `docker-compose run web pwd` - lists the pwd for containers listed as web in docker-compose.yml
-`docker-compose run web env` - lists the environment where 'web' is a service specified in the docker-compose.yml file.
+`docker-compose run web env` - lists the environment where 'web' is a service specified in the docker-compose.yml file. 
