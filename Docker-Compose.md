@@ -1,4 +1,20 @@
 ##Getting Started##
 
-A quick example that works can be found here:
+Docker Compose can be used to specify and quickly deploy multiple Docker containers using a docker-compose.yml file. This file can used with a "Dockerfile" that specifies a docker image to construct.
+
+A quick example that I tested and found works is here:
 [Docker Compose Getting Started](https://docs.docker.com/compose/gettingstarted/)
+
+If using Docker-Toolbox on Windows be sure to put all the files in a new folder in 'C:/users/username/' so that they can be shared between the Windows Host and the VirtualBox VM. This share is setup when ToolBox was installed.
+
+##Commands##
+
+`docker-compose` - lists all the commands that docker-compose accepts
+
+`docker-compose up -d` - Reads the compose file and creates the containers. The '-d' flag runs it as a daemon so the CLI is still available after it runs.
+
+`docker-compose run [service]` - used to run commands inside the containers listed as service in docker-compose.yml
+
+**Examples:**
+
+`docker-compose run web env` - lists the environment where 'web' is a service specified in the docker-compose.yml file.
