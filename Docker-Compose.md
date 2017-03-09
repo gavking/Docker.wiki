@@ -1,6 +1,6 @@
 ##Getting Started##
 
-Docker Compose can be used to specify and quickly deploy multiple Docker containers using a **docker-compose.yml** file. This file can used with a "Dockerfile" that specifies a docker image to construct.
+Docker Compose can be used to specify and quickly deploy multiple Docker containers using a **docker-compose.yml** file. This file can optionally reference "Dockerfile's" that further specify how to create a docker image.
 
 A quick example that I tested and found works is here:
 [Docker Compose Getting Started](https://docs.docker.com/compose/gettingstarted/)
