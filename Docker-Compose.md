@@ -34,8 +34,8 @@ This Compose file uses version '2' of docker-compose and defines two "services" 
 
 `docker-compose down` - Removes the containers, add the option '--volumes' to remove any data volumes.
 
-`docker-compose run [service]` - used to run commands inside the containers listed as service in docker-compose.yml
+`docker-compose run [service]` - used to run commands inside the containers for a particular service in docker-compose.yml
 
 **Examples:**
 `docker-compose run web pwd` - lists the pwd for containers listed as web in docker-compose.yml
-`docker-compose run web env` - lists the environment where 'web' is a service specified in the docker-compose.yml file. 
+`docker-compose run web env` - lists the environment variables where 'web' is a service specified in the docker-compose.yml file. 
