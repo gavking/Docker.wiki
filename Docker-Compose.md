@@ -1,6 +1,6 @@
 ##Getting Started##
 
-Docker Compose can be used to specify and quickly deploy multiple Docker containers using a docker-compose.yml file. This file can used with a "Dockerfile" that specifies a docker image to construct.
+Docker Compose can be used to specify and quickly deploy multiple Docker containers using a **docker-compose.yml** file. This file can used with a "Dockerfile" that specifies a docker image to construct.
 
 A quick example that I tested and found works is here:
 [Docker Compose Getting Started](https://docs.docker.com/compose/gettingstarted/)
@@ -20,7 +20,7 @@ If using Docker-Toolbox on Windows be sure to put all the files in a new folder 
     redis:
         image: "redis:alpine"
 
-This Compose file uses version '2' of docker-compose and defines two "services" named 'web' and 'redis'. The 'web' service container is to be built from a Dockerfile in the same directory (Dockerfile's are recipes for creating containers). It will forward the exposed port 5000 on the container to port 5000 on the host machine. Mounts the project directory on the host to /code inside the container, allowing you to modify the code without having to rebuild the image. The 'redis' service uses a public Redis image pulled from the Docker Hub registry. The overall outcome of running docker-compose with this file would be two containers one running "Redis" and another running the web app accessible at VM-HOST-IP:5000.
+This is the example file from the Getting Started link above. This Compose file uses version '2' of docker-compose and defines two "services" named 'web' and 'redis'. The 'web' service container is to be built from a Dockerfile in the same directory (Dockerfile's are recipes for creating containers). It will forward the exposed port 5000 on the container to port 5000 on the host machine. Mounts the project directory on the host to /code inside the container, allowing you to modify the code without having to rebuild the image. The 'redis' service uses a public Redis image pulled from the Docker Hub registry. The overall outcome of running docker-compose with this file would be two containers one running "Redis" and another running the web app accessible at VM-HOST-IP:5000.
 
 ##Commands##
 
