@@ -17,6 +17,9 @@ Run the Docker Quickstart Terminal
 A list of docker images can be found on [DockerHub](https://hub.docker.com/)  
 `docker images`  //lists all images currently downloaded
 
+##Remove Images
+`docker rmi the_image`
+
 ##Creating Containers
 
 `docker run docker-image` //creates and starts a container from selected image  
